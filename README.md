@@ -4,9 +4,9 @@ I'm a software engineer from Braga, Portugal. For the last five years I've built
 
 ## Things I've built
 
-**[Pitwall](https://github.com/OleksandrS23/ac-pitwall)** · Run a private Assetto Corsa server from your phone: live track map, race bots, settings, cars and tracks. Friends get their own page to vote on the next race, watch past races again and compare laps corner by corner. Python and plain JavaScript, no dependencies, packed as a Docker image.
+**[Pitwall](https://github.com/OleksandrS23/ac-pitwall)** · Run a private Assetto Corsa server from your phone: live track map, race bots, settings, cars and tracks. A public page lets everyone vote on the next race, watch past races again and compare laps corner by corner. Python and plain JavaScript, no dependencies, packed as a Docker image.
 
-<a href="https://github.com/OleksandrS23/ac-pitwall"><img src="https://raw.githubusercontent.com/OleksandrS23/ac-pitwall/main/docs/live.png" alt="Pitwall's live page: a track map with every car, times and quick controls" width="640"></a>
+<a href="https://github.com/OleksandrS23/ac-pitwall"><img src="https://raw.githubusercontent.com/OleksandrS23/ac-pitwall/main/docs/pitwall.gif" alt="Pictures of Admin Pitwall and Public Pitwall, one after the other: live map, settings, vote, dashboard, laps compared and a past race" width="640"></a>
 
 **[Spotify2Yt](https://github.com/OleksandrS23/Spotify2Yt)** · Move your Spotify Liked Songs to YouTube Music. A small app for Windows, macOS and Linux that needs no API keys.
 
